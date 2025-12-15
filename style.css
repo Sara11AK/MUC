@@ -1,0 +1,91 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Background */
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #052d4f, #052d4f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card */
+.card {
+    background: rgba(245, 244, 244, 0.3); /* شفافية */
+    padding: 50px 40px;
+    width: 460px;              /* أعرض */
+    border-radius: 18px;
+    text-align: center;
+
+    /* Glass effect */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+
+/* Title */
+.card h1 {
+    color: #021d35;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+/* Subtitle */
+.subtitle {
+    color: white;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+/* Buttons container */
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Button base */
+.btn {
+    padding: 12px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Primary button */
+.btn-primary {
+    background: #052d4f;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #9fb9d1;
+}
+
+/* Outline button */
+.btn-outline {
+    background: #052d4f;
+    color: white;
+}
+
+.btn-outline:hover {
+   background: #9fb9d1;
+}

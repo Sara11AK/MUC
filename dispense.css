@@ -1,0 +1,88 @@
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #052d4f, #031f36);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  width: 520px;
+  background: rgba(245, 244, 244, 0.22);
+  padding: 45px;
+  border-radius: 18px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.25);
+  box-shadow: 0 18px 45px rgba(0,0,0,0.28);
+}
+
+h1 {
+  color: #021d35;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: white;
+  margin-bottom: 25px;
+}
+
+.summary {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.medicine-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255,255,255,0.25);
+  padding: 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #021d35;
+  font-weight: 600;
+}
+
+.medicine-item input {
+  accent-color: #052d4f;
+}
+
+.buttons-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.btn {
+  padding: 12px 22px;
+  border-radius: 10px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.btn-primary {
+  background: #052d4f;
+  color: white;
+}
+
+.btn-outline {
+  background: rgba(255,255,255,0.25);
+  color: white;
+}
+
+.status {
+  margin-top: 10px;
+  font-weight: 600;
+}

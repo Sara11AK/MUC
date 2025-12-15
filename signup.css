@@ -1,0 +1,143 @@
+/* Reset */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Background */
+body{
+  height:100vh;
+  background: linear-gradient(135deg, #052d4f, #041f36);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* Container */
+.container{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding: 18px;
+}
+
+/* Card (glass) */
+.card{
+  width: 520px;
+  max-width: 95vw;
+  background: rgba(245, 244, 244, 0.22);
+
+  padding: 28px 36px;   /* ⬅️ قلليها من 44px */
+
+  border-radius: 18px;
+  text-align: center;
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255,255,255,0.22);
+  box-shadow: 0 18px 45px rgba(0,0,0,0.28);
+}
+
+
+.card h1{
+  color: #021d35;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.subtitle{
+  color: rgba(255,255,255,0.9);
+  font-size: 15px;
+  margin-bottom: 26px;
+}
+
+/* Form */
+.form{
+  display:flex;
+  flex-direction:column;
+  gap: 14px;
+  text-align: left;
+}
+
+.input-group label{
+  display:block;
+  margin-bottom: 6px;
+  color: rgba(255,255,255,0.9);
+  font-size: 14px;
+}
+
+.input-group input{
+  width:100%;
+  padding: 12px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.25);
+  outline:none;
+  background: rgba(255,255,255,0.18);
+  color:white;
+}
+
+.input-group input::placeholder{
+  color: rgba(255,255,255,0.65);
+}
+
+.input-group input:focus{
+  border-color: rgba(159,185,209,0.95);
+  box-shadow: 0 0 0 4px rgba(159,185,209,0.18);
+}
+
+/* Buttons */
+.btn{
+  padding: 12px;
+  border: none;
+  cursor: pointer;
+  text-decoration:none;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: 0.25s;
+}
+
+.btn-full{ width: 100%; }
+
+.btn-primary{
+  background:#052d4f;
+  color:white;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.22);
+}
+
+.btn-primary:hover{
+  background:#9fb9d1;
+  color:#052d4f;
+}
+
+/* Links */
+.link{
+  color:#9fb9d1;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.link:hover{ text-decoration:underline; }
+
+.helper{
+  text-align:center;
+  color: rgba(255,255,255,0.85);
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.back{
+  display:inline-block;
+  text-align:center;
+  margin-top: 6px;
+  color: rgba(255,255,255,0.75);
+  text-decoration:none;
+  font-size: 14px;
+}
+
+.back:hover{
+  color: rgba(255,255,255,0.95);
+}
